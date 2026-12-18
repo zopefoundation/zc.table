@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zc.table"
-version = "2.1.dev0"
+version = "2.1"
 description = "Zope table implementation"
 license = "ZPL-2.1"
 classifiers = [
