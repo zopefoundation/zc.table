@@ -20,3 +20,13 @@ fail-under = 71
 testenv-deps = [
     "wheel",
     ]
+
+[manifest]
+additional-rules = [
+    "recursive-include src *.gif",
+    "recursive-include src *.js",
+    "recursive-include src *.pt",
+    "recursive-include src *.rst",
+    "recursive-include src *.txt",
+    "recursive-include src *.zcml",
+    ]
